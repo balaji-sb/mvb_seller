@@ -1,0 +1,92 @@
+{
+  "onboarding": {
+    "title_1": "Welcome users!",
+    "description_1": "நம்ம கைத்தறிநகர் app welcomes you.",
+    "title_2": "Find Local Places",
+    "description_2": "Discover local places, connect with your community, and make a difference.",
+    "title_3": "Connect with local employees.",
+    "description_3": "You can easily find job expert details for all sectors here.",
+    "skip": "Skip",
+    "next": "Next",
+    "done": "Done",
+    "back": "Back"
+  },
+  "menu": {
+    "places": "Places",
+    "employees": "Employees",
+    "settings": "Settings"
+  },
+  "places": {
+    "saloon": "Saloon",
+    "mechanic_shops": "Mechanic Shops",
+    "e_seva": "E-Seva Centre",
+    "blouse_shops": "Blouse Shops",
+    "boutique": "Boutique",
+    "juice_shops": "Juice Shops",
+    "shop_name": "Shop Name",
+    "contact_person": "Contact Person",
+    "address": "Address",
+    "get_directions": "Get Directions",
+    "call_now": "Call Now"
+  },
+  "employees": {
+    "aasari": "Aasari",
+    "carpentar": "Carpentar",
+    "eseva_managers": "E-Seva Managers",
+    "kothanar": "Kothanar",
+    "mechanic": "Mechanic",
+    "plumber": "Plumber",
+    "painter": "Painter",
+    "tution_master": "Tution Master"
+  },
+  "common": {
+    "search": "Search",
+    "search_places": "Search places...",
+    "search_employees": "Search employees...",
+    "results_found": "{{value}} results found",
+    "results": "Results",
+    "save": "Save",
+    "update": "Update"
+  },
+  "settings": {
+    "settings_title": "Settings",
+    "about_app": "About App",
+    "about": "About",
+    "explore_areaname": "Explore {{value}}",
+    "about_appName": "More Info about {{value}}",
+    "change_language": "Change Language",
+    "version": "App Version {{value}}",
+    "select_language": "Select Language",
+    "english": "English",
+    "tamil": "Tamil"
+  },
+  "auth": {
+    "login_title": "Seller Login",
+    "login": "Login",
+    "username": "Username",
+    "password": "Password"
+  },
+  "home": {
+    "quantity": "Quantity",
+    "isAvailable": "Is Available"
+  },
+  "item": {
+    "add_item": "Add Item",
+    "edit_item": "Edit Item",
+    "delete_title": "Are you sure want to delete?",
+    "yes": "Yes Proceed",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "image": "Image",
+    "title": "Title",
+    "title_placeholder": "Eg. Bangles/Clips/",
+    "quantity": "Quantity",
+    "browse": "Browse",
+    "item_image": "Item Image",
+    "item_details": "Item Details",
+    "stock_available": "Stock Available",
+    "save": "Save",
+    "update": "Update"
+  }
+}

@@ -1,5 +1,29 @@
 {
   "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+     "skipLibCheck": true,
+    "baseUrl": ".",
+    "jsx": "react-native",
+    "target": "esNext",
+    "moduleResolution": "bundler",
+    "lib": ["es2019"],
+    "paths": {
+      "@components/*": ["src/components/*"],
+      "@screens/*": ["src/screens/*"],
+      "@utils/*": ["src/utils/*"],
+      "@assets/*": ["src/assets/*"],
+      "@hooks/*": ["src/hooks/*"],
+      "@navigation/*": ["src/navigation/*"],
+      "@entity/*": ["src/entity/*"],
+      "@services/*": ["src/services/*"],
+      "@routes/*": ["src/routes/*"],
+      "@themes/*": ["src/themes/*"],
+      "@context/*": ["src/context/*"],
+      "@redux/*": ["src/redux/*"],
+      "@localization/*": ["src/localization/*"],
+      "@mock/*": ["src/mock/*"],
+    }
+  },
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["**/node_modules", "**/Pods"]
 }
